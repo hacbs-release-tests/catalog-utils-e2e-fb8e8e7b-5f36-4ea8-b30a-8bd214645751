@@ -207,7 +207,7 @@ spec:
               secretName: $(params.cluster-access-secret)
         steps:
           - name: run-test
-            image: quay.io/konflux-ci/release-service-utils@sha256:e852a62497c4537059bb1f4c3ddf5c1a813b2b22bd9f4bb826cffb36af7d5f65
+            image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:1d733ba96cc9e078b08adef2722b0ec1467daa0f59ba21676ae4fc4237ea0193
             env:
               - name: KUBECONFIG
                 value: /tmp/cluster-kubeconfig/kubeconfig

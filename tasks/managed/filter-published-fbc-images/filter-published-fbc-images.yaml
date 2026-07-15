@@ -102,7 +102,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: setup-pyxis-cert
-      image: quay.io/konflux-ci/release-service-utils:cee1fd0191e750b0736d8197701d91ce2f308e03
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:1d733ba96cc9e078b08adef2722b0ec1467daa0f59ba21676ae4fc4237ea0193
       computeResources:
         limits:
           memory: 64Mi
@@ -122,7 +122,7 @@ spec:
         echo "${PYXIS_CERT}" > /var/workdir/crt
         echo "${PYXIS_KEY}" > /var/workdir/key
     - name: filter-already-released-images
-      image: quay.io/konflux-ci/release-service-utils:cee1fd0191e750b0736d8197701d91ce2f308e03
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:1d733ba96cc9e078b08adef2722b0ec1467daa0f59ba21676ae4fc4237ea0193
       computeResources:
         limits:
           memory: 512Mi
